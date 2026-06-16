@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pós-Graduação em Neurociência da Música — FETES | Polo Alpha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root {
+    --azul-900: #0a1628;
+    --azul-800: #0f2240;
+    --azul-700: #142d56;
+    --azul-600: #1a3a6e;
+    --azul-500: #234b8c;
+    --azul-400: #2d5ea8;
+    --azul-300: #4a7ec4;
+    --azul-200: #7aa3d9;
+    --azul-100: #b8d0eb;
+    --dourado: #c9a44a;
+    --dourado-claro: #d4b96a;
+    --dourado-escuro: #a6832f;
+    --branco: #ffffff;
+    --offwhite: #f5f7fa;
+    --cinza-100: #e8ecf1;
+    --cinza-200: #d1d9e3;
+    --texto-principal: #1a2332;
+    --texto-secundario: #5a6b7f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--texto-principal);
+    background: var(--offwhite);
+    line-height: 1.6;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    background: var(--branco);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 30px rgba(10,22,40,0.12);
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; margin-bottom: 0; }
+  /* Capa */
+  .capa {
+    background: linear-gradient(135deg, var(--azul-900) 0%, var(--azul-700) 50%, var(--azul-600) 100%);
+    color: var(--branco);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 60px 50px;
+  }
+  .capa::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,164,74,0.08) 0%, transparent 70%);
+  }
+  .capa::after {
+    content: '';
+    position: absolute;
+    bottom: -150px; left: -150px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(42,94,168,0.15) 0%, transparent 70%);
+  }
+  .capa-deco {
+    position: absolute;
+    top: 40px; left: 40px; right: 40px; bottom: 40px;
+    border: 1px solid rgba(201,164,74,0.25);
+    pointer-events: none;
+  }
+  .capa-deco::before {
+    content: '';
+    position: absolute;
+    top: 10px; left: 10px; right: 10px; bottom: 10px;
+    border: 1px solid rgba(201,164,74,0.12);
+  }
+  .capa-content { position: relative; z-index: 2; width: 100%; }
+  .capa-badge {
+    display: inline-block;
+    background: rgba(201,164,74,0.15);
+    border: 1px solid var(--dourado);
+    color: var(--dourado-claro);
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+  .capa h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: var(--branco);
+  }
+  .capa h1 .linha-destaque {
+    color: var(--dourado);
+    display: block;
+  }
+  .capa-subtitulo {
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--azul-100);
+    max-width: 600px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+  }
+  .capa-chamada {
+    background: rgba(255,255,255,0.06);
+    border-left: 3px solid var(--dourado);
+    padding: 20px 30px;
+    text-align: left;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--azul-100);
+    line-height: 1.7;
+  }
+  .capa-info-badges {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+  .capa-info-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--azul-200);
+  }
+  .capa-info-badge i {
+    font-size: 18px;
+    color: var(--dourado);
+  }
+  .capa-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: auto;
+    padding-top: 30px;
+    border-top: 1px solid rgba(201,164,74,0.2);
+  }
+  .capa-logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--azul-100);
+  }
+  .capa-logo-box i {
+    font-size: 24px;
+    color: var(--dourado);
+  }
+  .capa-deco-lines {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--dourado) 0%, var(--dourado-claro) 50%, var(--dourado) 100%);
+  }
+  /* Páginas internas */
+  .page-header {
+    background: linear-gradient(135deg, var(--azul-800) 0%, var(--azul-600) 100%);
+    padding: 35px 50px;
+    color: var(--branco);
+    position: relative;
+  }
+  .page-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--dourado) 0%, var(--dourado-claro) 50%, var(--dourado) 100%);
+  }
+  .page-header-numero {
+    display: inline-block;
+    width: 36px; height: 36px;
+    border: 2px solid var(--dourado);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dourado);
+    margin-bottom: 12px;
+  }
+  .page-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--branco);
+  }
+  .page-header-sub {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--azul-200);
+    margin-top: 6px;
+  }
+  .page-body {
+    padding: 40px 50px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .page-footer {
+    padding: 15px 50px;
+    border-top: 1px solid var(--cinza-100);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    color: var(--texto-secundario);
+  }
+  .page-footer .footer-brand {
+    font-weight: 600;
+    color: var(--azul-600);
+  }
+  .page-footer .footer-dourado {
+    color: var(--dourado-escuro);
+    font-weight: 600;
+  }
+  /* Cards */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .card {
+    background: var(--branco);
+    border: 1px solid var(--cinza-100);
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  .card:hover {
+    border-color: var(--azul-300);
+    box-shadow: 0 8px 24px rgba(10,22,40,0.08);
+  }
+  .card-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    color: var(--dourado);
+    font-size: 20px;
+  }
+  .card-icon.dourado {
+    background: linear-gradient(135deg, var(--dourado-escuro) 0%, var(--dourado) 100%);
+    color: var(--azul-900);
+  }
+  .card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--azul-800);
+    margin-bottom: 8px;
+  }
+  .card p {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+  }
+  .card-destaque {
+    background: linear-gradient(135deg, var(--azul-800) 0%, var(--azul-600) 100%);
+    color: var(--branco);
+    border: none;
+  }
+  .card-destaque h3 { color: var(--branco); }
+  .card-destaque p { color: var(--azul-100); }
+  .card-destaque .card-icon {
+    background: rgba(201,164,74,0.2);
+    color: var(--dourado);
+  }
+  /* Grid 3 colunas */
+  .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .grid-1 { grid-template-columns: 1fr; }
+  /* Mercado */
+  .mercado-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .mercado-item {
+    background: linear-gradient(135deg, var(--azul-800) 0%, var(--azul-600) 100%);
+    border-radius: 12px;
+    padding: 24px 20px;
+    text-align: center;
+    color: var(--branco);
+    position: relative;
+    overflow: hidden;
+  }
+  .mercado-item::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--dourado);
+  }
+  .mercado-item i {
+    font-size: 28px;
+    color: var(--dourado);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .mercado-item h4 {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .mercado-item p {
+    font-size: 11px;
+    color: var(--azul-200);
+    line-height: 1.5;
+  }
+  /* Estrutura */
+  .estrutura-badges {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  .estrutura-badge {
+    text-align: center;
+    padding: 20px 24px;
+    background: var(--branco);
+    border: 2px solid var(--azul-200);
+    border-radius: 16px;
+    min-width: 140px;
+  }
+  .estrutura-badge i {
+    font-size: 28px;
+    color: var(--dourado);
+    margin-bottom: 8px;
+    display: block;
+  }
+  .estrutura-badge .valor {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--azul-800);
+    display: block;
+  }
+  .estrutura-badge .label {
+    font-size: 11px;
+    color: var(--texto-secundario);
+    font-weight: 500;
+  }
+  .info-box {
+    background: linear-gradient(135deg, var(--azul-50, #f0f4f9) 0%, var(--branco) 100%);
+    border-left: 4px solid var(--dourado);
+    padding: 20px 24px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 16px;
+  }
+  .info-box h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--azul-800);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .info-box h4 i { color: var(--dourado); }
+  .info-box p, .info-box li {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+  }
+  .info-box ul { padding-left: 20px; margin-top: 6px; }
+  .info-box ul li { margin-bottom: 4px; }
+  /* Grade */
+  .modulo {
+    margin-bottom: 24px;
+  }
+  .modulo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--cinza-100);
+  }
+  .modulo-numero {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    color: var(--branco);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .modulo-titulo {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--azul-800);
+  }
+  .modulo-lista {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .disciplina-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--branco);
+    border: 1px solid var(--cinza-100);
+    border-radius: 10px;
+    position: relative;
+  }
+  .disciplina-item::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    background: var(--dourado);
+    border-radius: 10px 0 0 10px;
+  }
+  .disciplina-numero {
+    width: 28px; height: 28px;
+    background: var(--azul-100);
+    color: var(--azul-700);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .disciplina-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--azul-800);
+    margin-bottom: 2px;
+  }
+  .disciplina-info p {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    line-height: 1.5;
+  }
+  .disciplina-docente {
+    font-size: 11px;
+    color: var(--dourado-escuro);
+    font-weight: 600;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .disciplina-docente i { font-size: 10px; }
+  /* Docentes */
+  .docente-card {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    background: var(--branco);
+    border: 1px solid var(--cinza-100);
+    border-radius: 12px;
+    margin-bottom: 14px;
+    position: relative;
+    overflow: hidden;
+  }
+  .docente-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 5px;
+    background: linear-gradient(180deg, var(--dourado) 0%, var(--dourado-claro) 100%);
+  }
+  .docente-avatar {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dourado);
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .docente-info { flex: 1; }
+  .docente-info h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--azul-800);
+    margin-bottom: 2px;
+  }
+  .docente-titulo {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    color: var(--branco);
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .docente-info p {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    line-height: 1.5;
+  }
+  .docente-disciplinas {
+    font-size: 11px;
+    color: var(--dourado-escuro);
+    font-weight: 600;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .docente-disciplinas i { font-size: 10px; }
+  /* Depoimentos */
+  .depoimento-card {
+    background: var(--branco);
+    border: 1px solid var(--cinza-100);
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    margin-bottom: 16px;
+  }
+  .depoimento-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: var(--dourado);
+    opacity: 0.3;
+    position: absolute;
+    top: 10px; left: 16px;
+    line-height: 1;
+  }
+  .depoimento-texto {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    font-style: italic;
+    line-height: 1.7;
+    padding-left: 24px;
+    position: relative;
+    z-index: 1;
+  }
+  .depoimento-autor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding-left: 24px;
+  }
+  .depoimento-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--azul-600) 0%, var(--azul-400) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dourado);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .depoimento-nome {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--azul-800);
+  }
+  .depoimento-cargo {
+    font-size: 11px;
+    color: var(--texto-secundario);
+  }
+  .prova-social {
+    background: linear-gradient(135deg, var(--azul-800) 0%, var(--azul-600) 100%);
+    border-radius: 12px;
+    padding: 24px;
+    color: var(--branco);
+    text-align: center;
+    margin-top: 20px;
+  }
+  .prova-social i {
+    font-size: 32px;
+    color: var(--dourado);
+    margin-bottom: 10px;
+    display: block;
+  }
+  .prova-social .numero {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--dourado);
+    display: block;
+  }
+  .prova-social .label {
+    font-size: 13px;
+    color: var(--azul-200);
+  }
+  .prova-social .link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--dourado-claro);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  /* Investimento */
+  .investimento-box {
+    background: linear-gradient(135deg, var(--azul-900) 0%, var(--azul-700) 100%);
+    border-radius: 16px;
+    padding: 40px;
+    color: var(--branco);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+  .investimento-box::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(201,164,74,0.06) 0%, transparent 60%);
+  }
+  .investimento-box .tag {
+    display: inline-block;
+    background: var(--dourado);
+    color: var(--azul-900);
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .investimento-preco {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--dourado);
+    line-height: 1;
+    position: relative;
+    z-index: 1;
+  }
+  .investimento-preco span {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--azul-200);
+    display: block;
+    margin-top: 6px;
+  }
+  .investimento-divisor {
+    width: 60px;
+    height: 2px;
+    background: var(--dourado);
+    margin: 20px auto;
+    position: relative;
+    z-index: 1;
+  }
+  .investimento-avista {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--branco);
+    position: relative;
+    z-index: 1;
+  }
+  .investimento-avista span {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--azul-200);
+    display: block;
+    margin-top: 4px;
+  }
+  .investimento-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .investimento-info-item {
+    background: var(--branco);
+    border: 1px solid var(--cinza-100);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .investimento-info-item i {
+    font-size: 20px;
+    color: var(--dourado);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .investimento-info-item h4 {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--azul-800);
+    margin-bottom: 2px;
+  }
+  .investimento-info-item p {
+    font-size: 11px;
+    color: var(--texto-secundario);
+  }
+  /* CTA Final */
+  .cta-page {
+    background: linear-gradient(135deg, var(--azul-900) 0%, var(--azul-700) 50%, var(--azul-600) 100%);
+    color: var(--branco);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+  }
+  .cta-page .cta-chamada {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.4;
+    max-width: 700px;
+    margin: 0 auto 40px;
+  }
+  .cta-page .cta-chamada .destaque { color: var(--dourado); }
+  .cta-botao {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--dourado) 0%, var(--dourado-claro) 100%);
+    color: var(--azul-900);
+    padding: 18px 48px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 24px rgba(201,164,74,0.3);
+  }
+  .cta-contatos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+  }
+  .cta-contato-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,164,74,0.2);
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+  }
+  .cta-contato-item i {
+    font-size: 18px;
+    color: var(--dourado);
+    width: 24px;
+    text-align: center;
+  }
+  .cta-contato-item span {
+    font-size: 12px;
+    color: var(--azul-100);
+    font-weight: 500;
+  }
+  .cta-contato-item a {
+    color: var(--dourado-claro);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .cta-rodape {
+    margin-top: auto;
+    padding-top: 30px;
+    border-top: 1px solid rgba(201,164,74,0.2);
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .cta-rodape-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--azul-200);
+  }
+  .cta-rodape-item i { color: var(--dourado); }
+  /* Badges institucionais */
+  .inst-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .inst-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    color: var(--branco);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .inst-badge i { color: var(--dourado); font-size: 12px; }
+  .inst-badge.dourado {
+    background: linear-gradient(135deg, var(--dourado-escuro) 0%, var(--dourado) 100%);
+    color: var(--azul-900);
+  }
+  .inst-badge.dourado i { color: var(--azul-900); }
+  /* Tabelas responsivas */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+  th {
+    background: linear-gradient(135deg, var(--azul-700) 0%, var(--azul-500) 100%);
+    color: var(--branco);
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: 600;
+  }
+  th:first-child { border-radius: 8px 0 0 0; }
+  th:last-child { border-radius: 0 8px 0 0; }
+  td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--cinza-100);
+    color: var(--texto-secundario);
+  }
+  tr:last-child td:first-child { border-radius: 0 0 0 8px; }
+  tr:last-child td:last-child { border-radius: 0 0 8px 0; }
+  tr:nth-child(even) { background: var(--offwhite); }
+  tr:hover { background: var(--cinza-100); }
+  td strong { color: var(--azul-800); font-weight: 600; }
+  td .docente-tag {
+    display: inline-block;
+    background: var(--azul-100);
+    color: var(--azul-700);
+    padding: 2px 10px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 600;
+  }
+  /* Print */
+  @media print {
+    body { background: white; }
+    .page {
+      box-shadow: none;
+      margin: 0;
+      page-break-after: always;
+      width: 100%;
+      min-height: 100vh;
+    }
+    .page:last-child { page-break-after: avoid; }
+  }
+  @media (max-width: 768px) {
+    .page { width: 100%; margin: 0 0 4px; }
+    .page-body { padding: 24px; }
+    .page-header { padding: 24px; }
+    .cards-grid, .grid-3, .mercado-grid, .cta-contatos, .investimento-info { grid-template-columns: 1fr; }
+    .capa h1 { font-size: 32px; }
+    .capa-info-badges { gap: 15px; }
+    .estrutura-badges { gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== CAPA ==================== -->
+<div class="page capa">
+  <div class="capa-deco"></div>
+  <div class="capa-content">
+    <div class="capa-badge">Pós-Graduação Lato Sensu</div>
+    <h1>Neurociência<br>da <span class="linha-destaque">Música</span></h1>
+    <p class="capa-subtitulo">Compreenda como o cérebro aprende, processa e transforma a experiência musical para potencializar sua atuação profissional.</p>
+    <div class="capa-chamada">
+      Uma formação de excelência que integra ciência, música e comportamento humano, capacitando você a aplicar conhecimentos neurocientíficos na prática musical, educacional e terapêutica.
+    </div>
+    <div class="capa-info-badges">
+      <div class="capa-info-badge"><i class="fas fa-laptop"></i> EAD — 360h</div>
+      <div class="capa-info-badge"><i class="fas fa-video"></i> Aulas ao Vivo</div>
+      <div class="capa-info-badge"><i class="fas fa-certificate"></i> MEC</div>
+      <div class="capa-info-badge"><i class="fas fa-brain"></i> Neurociência</div>
+      <div class="capa-info-badge"><i class="fas fa-music"></i> Música</div>
+    </div>
+    <div class="capa-logos">
+      <div class="capa-logo-box"><i class="fas fa-university"></i> FETES</div>
+      <div class="capa-logo-box"><i class="fas fa-graduation-cap"></i> Polo Alpha</div>
+    </div>
+  </div>
+  <div class="capa-deco-lines"></div>
+</div>
+
+<!-- ==================== PÁGINA 2: APRESENTAÇÃO ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">01</div>
+    <h2>Apresentação do Curso</h2>
+    <div class="page-header-sub">Conheça a Pós-Graduação em Neurociência da Música</div>
+  </div>
+  <div class="page-body">
+    <div class="inst-badges">
+      <div class="inst-badge"><i class="fas fa-calendar-check"></i> Início Imediato</div>
+      <div class="inst-badge"><i class="fas fa-laptop"></i> EAD 360h</div>
+      <div class="inst-badge dourado"><i class="fas fa-trophy"></i> Certificação MEC</div>
+      <div class="inst-badge"><i class="fas fa-video"></i> Aulas ao Vivo + Gravações</div>
+      <div class="inst-badge"><i class="fas fa-file-alt"></i> Artigo Científico</div>
+    </div>
+    <div class="cards-grid">
+      <div class="card card-destaque">
+        <div class="card-icon"><i class="fas fa-brain"></i></div>
+        <h3>O que é Neurociência da Música?</h3>
+        <p>Área interdisciplinar que investiga os processos cerebrais envolvidos na percepção, execução, criação e resposta emocional à música. Une conhecimentos da neurociência, psicologia, musicologia e educação musical.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Objetivos da Formação</h3>
+        <p>Capacitar profissionais a compreender e aplicar os mecanismos neurais da aprendizagem musical, otimizar práticas pedagógicas e desenvolver abordagens inovadoras baseadas em evidências científicas.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-flask"></i></div>
+        <h3>Aplicações Práticas</h3>
+        <p>Desde a sala de aula até a clínica de reabilitação: a neurociência da música transforma a forma como ensinamos, aprendemos, tocamos, cantamos e utilizamos a música como ferramenta terapêutica.</p>
+      </div>
+      <div class="card card-destaque">
+        <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Relevância na Educação</h3>
+        <p>A compreensão científica do cérebro musical revoluciona a educação, permitindo métodos de ensino mais eficientes, personalizados e alinhados ao funcionamento natural da cognição humana.</p>
+      </div>
+    </div>
+    <div class="info-box" style="margin-top:20px;">
+      <h4><i class="fas fa-users"></i> Público-Alvo</h4>
+      <p>Professores de música, educadores musicais, instrumentistas, cantores, regentes, preparadores vocais, musicoterapeutas, psicopedagogos, fonoaudiólogos, profissionais da saúde, pesquisadores e todos os interessados na relação entre música, cérebro e aprendizagem.</p>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 3: POR QUE FAZER? ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">02</div>
+    <h2>Por que Fazer esta Pós-Graduação?</h2>
+    <div class="page-header-sub">Seis razões para se especializar agora</div>
+  </div>
+  <div class="page-body">
+    <div class="cards-grid grid-3">
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-microscope"></i></div>
+        <h3>Compreensão Científica</h3>
+        <p>Entenda como o cérebro processa altura, timbre, ritmo e emoção. Domine os mecanismos neurais que sustentam a percepção, execução e criação musical.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Aplicação na Educação</h3>
+        <p>Aplique a neurociência na sala de aula. Desenvolva métodos pedagógicos baseados no funcionamento cerebral e otimize a aprendizagem dos seus alunos.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-user-tie"></i></div>
+        <h3>Desenvolvimento Profissional</h3>
+        <p>Diferencie-se no mercado com uma formação de alto nível. Torne-se referência na área e amplie suas oportunidades de atuação e remuneração.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-sync-alt"></i></div>
+        <h3>Atualização Acadêmica</h3>
+        <p>Mantenha-se atualizado com as mais recentes descobertas científicas sobre neuroplasticidade, cognição musical e reabilitação neurológica.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-expand-arrows-alt"></i></div>
+        <h3>Ampliação de Atuação</h3>
+        <p>Atue em educação, pesquisa, musicoterapia, preparação vocal, psicopedagogia, reabilitação e consultorias educacionais com base científica.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+        <h3>Integração Interdisciplinar</h3>
+        <p>Conecte ciência, música e comportamento humano. Uma visão integrada que enriquece sua prática profissional e expande seus horizontes.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 4: DIFERENCIAIS ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">03</div>
+    <h2>Diferenciais do Curso</h2>
+    <div class="page-header-sub">O que torna esta formação única</div>
+  </div>
+  <div class="page-body">
+    <div class="cards-grid grid-4">
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-video"></i></div>
+        <h3>Aulas ao Vivo</h3>
+        <p>Interação direta com professores especialistas em tempo real, com possibilidade de tirar dúvidas e aprofundar temas durante as aulas.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-play-circle"></i></div>
+        <h3>Gravações na Plataforma</h3>
+        <p>Todas as aulas ao vivo são gravadas e disponibilizadas na plataforma digital da FETES para acesso ilimitado dos alunos matriculados.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-clock"></i></div>
+        <h3>Flexibilidade Total</h3>
+        <p>Estude no seu ritmo. Combine aulas ao vivo com conteúdos já gravados, adaptando o cronograma à sua rotina profissional e pessoal.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-user-graduate"></i></div>
+        <h3>Corpo Docente Especializado</h3>
+        <p>Professores com titulação de mestrado e doutorado, com experiência acadêmica e profissional nas áreas de neurociência, música e educação.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-certificate"></i></div>
+        <h3>Certificação MEC</h3>
+        <p>Diploma de Pós-Graduação Lato Sensu reconhecido pelo Ministério da Educação, válido em todo o território nacional.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-network-wired"></i></div>
+        <h3>Formação Interdisciplinar</h3>
+        <p>Integração de neurociência, psicologia, musicologia, educação e terapia. Uma visão completa para uma atuação profissional diferenciada.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-atom"></i></div>
+        <h3>Conteúdo Baseado em Evidências</h3>
+        <p>Todo o material é construído a partir de pesquisas científicas atualizadas, garantindo uma formação alinhada ao estado da arte da área.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon dourado"><i class="fas fa-handshake"></i></div>
+        <h3>Networking de Qualidade</h3>
+        <p>Conecte-se com profissionais de diversas áreas da música, saúde e educação que compartilham o interesse pela neurociência musical.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 5: MERCADO ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">04</div>
+    <h2>Mercado de Atuação</h2>
+    <div class="page-header-sub">Onde você poderá trabalhar após se formar</div>
+  </div>
+  <div class="page-body">
+    <div class="mercado-grid">
+      <div class="mercado-item">
+        <i class="fas fa-chalkboard"></i>
+        <h4>Educação Musical</h4>
+        <p>Escolas de música, conservatórios e projetos educacionais com abordagens baseadas em neurociência.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-university"></i>
+        <h4>Universidades</h4>
+        <p>Pesquisa e ensino superior em programas de música, educação, psicologia e neurociência.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-hands-helping"></i>
+        <h4>Musicoterapia</h4>
+        <p>Atuação clínica em hospitais, clínicas e centros de reabilitação com fundamentos científicos.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-microphone"></i>
+        <h4>Preparação Vocal</h4>
+        <p>Treinamento de cantores e atores com compreensão dos mecanismos neurológicos da voz.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-flask"></i>
+        <h4>Pesquisa Científica</h4>
+        <p>Investigação em laboratórios de neuroimagem, psicologia cognitiva e musicologia científica.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-brain"></i>
+        <h4>Desenvolvimento Cognitivo</h4>
+        <p>Programas de estimulação cerebral infantil e adulta através da música e atividades musicais.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-child"></i>
+        <h4>Psicopedagogia</h4>
+        <p>Atendimento a crianças e adultos com dificuldades de aprendizagem utilizando a música.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-lightbulb"></i>
+        <h4>Consultorias</h4>
+        <p>Assessoria educacional e institucional para escolas e projetos que buscam inovação pedagógica.</p>
+      </div>
+      <div class="mercado-item">
+        <i class="fas fa-pen-fancy"></i>
+        <h4>Produção de Conteúdo</h4>
+        <p>Criação de materiais didáticos, cursos online, livros e artigos sobre neurociência da música.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 6: ESTRUTURA ACADÊMICA ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">05</div>
+    <h2>Estrutura Acadêmica</h2>
+    <div class="page-header-sub">Metodologia, organização e requisitos do curso</div>
+  </div>
+  <div class="page-body">
+    <div class="estrutura-badges">
+      <div class="estrutura-badge">
+        <i class="fas fa-laptop"></i>
+        <span class="valor">EAD</span>
+        <span class="label">100% Online</span>
+      </div>
+      <div class="estrutura-badge">
+        <i class="fas fa-clock"></i>
+        <span class="valor">360h</span>
+        <span class="label">Carga Horária</span>
+      </div>
+      <div class="estrutura-badge">
+        <i class="fas fa-book"></i>
+        <span class="valor">12</span>
+        <span class="label">Disciplinas</span>
+      </div>
+      <div class="estrutura-badge">
+        <i class="fas fa-certificate"></i>
+        <span class="valor">MEC</span>
+        <span class="label">Reconhecido</span>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <h4><i class="fas fa-graduation-cap"></i> Pré-requisitos</h4>
+      <p>Graduação concluída em qualquer área do conhecimento. Interessados sem graduação podem cursar como extensão, com certificação de conclusão de curso.</p>
+    </div>
+
+    <div class="info-box">
+      <h4><i class="fas fa-cogs"></i> Metodologia de Ensino</h4>
+      <ul>
+        <li><strong>Aulas ao vivo</strong> com professores especialistas e interação direta</li>
+        <li><strong>Aulas gravadas</strong> disponíveis na plataforma digital da FETES</li>
+        <li><strong>Conteúdo teórico-prático</strong> baseado em evidências científicas atualizadas</li>
+        <li><strong>Flexibilidade</strong> para estudar no seu ritmo e conciliar com a vida profissional</li>
+        <li><strong>Aula inaugural</strong> com Workshop de abertura do curso</li>
+      </ul>
+    </div>
+
+    <div class="info-box">
+      <h4><i class="fas fa-tasks"></i> Requisitos para Conclusão</h4>
+      <ul>
+        <li><strong>Artigo Científico:</strong> produção e entrega de artigo científico obrigatório</li>
+        <li><strong>Horas Complementares:</strong> cumprimento das atividades complementares do curso</li>
+        <li><strong>Acompanhamento das aulas:</strong> participação nas aulas ao vivo ou acesso às gravações</li>
+      </ul>
+    </div>
+
+    <div class="info-box">
+      <h4><i class="fas fa-award"></i> Certificação</h4>
+      <p>Diploma de Pós-Graduação Lato Sensu em Neurociência da Música, reconhecido pelo Ministério da Educação (MEC), válido em todo o território nacional para fins acadêmicos, profissionais e concursais.</p>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 7: GRADE CURRICULAR ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">06</div>
+    <h2>Grade Curricular</h2>
+    <div class="page-header-sub">12 disciplinas organizadas por módulos temáticos</div>
+  </div>
+  <div class="page-body">
+
+    <div class="modulo">
+      <div class="modulo-header">
+        <div class="modulo-numero">I</div>
+        <div class="modulo-titulo">Fundamentos Neurocientíficos</div>
+      </div>
+      <div class="modulo-lista">
+        <div class="disciplina-item">
+          <div class="disciplina-numero">01</div>
+          <div class="disciplina-info">
+            <h4>Fundamentos de Neurociência para Músicos</h4>
+            <p>Anatomia e fisiologia do sistema nervoso com foco na aplicação musical. Base para compreender as reações do sistema nervoso à prática musical e escuta ativa.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Miguel Iago</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">02</div>
+          <div class="disciplina-info">
+            <h4>Neurociência da Percepção Musical</h4>
+            <p>Como o cérebro interpreta altura, timbre, intensidade e tempo. Áreas corticais e subcorticais na decodificação de padrões sonoros e neuroimagem funcional.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Marcio da Costa</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">03</div>
+          <div class="disciplina-info">
+            <h4>Cognição Musical e Memória</h4>
+            <p>Processos cognitivos e formas de memória aplicadas à música: auditiva, procedimental, episódica e semântica. Como a prática afeta a retenção ao longo do tempo.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Esp. Plínio Duarte</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">04</div>
+          <div class="disciplina-info">
+            <h4>Neuroplasticidade e Treinamento Musical</h4>
+            <p>Transformações cerebrais induzidas pelo aprendizado musical. Alterações estruturais e funcionais no cérebro de músicos e efeitos da prática deliberada.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Marcio da Costa</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modulo">
+      <div class="modulo-header">
+        <div class="modulo-numero">II</div>
+        <div class="modulo-titulo">Música, Emoção e Desenvolvimento</div>
+      </div>
+      <div class="modulo-lista">
+        <div class="disciplina-item">
+          <div class="disciplina-numero">05</div>
+          <div class="disciplina-info">
+            <h4>Música, Emoção e Sistema Límbico</h4>
+            <p>Interações entre música e emoções, papel do sistema límbico. Bases neurais do prazer, nostalgia, euforia e envolvimento emocional na performance musical.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Profa. Esp. Tati Vidal</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">06</div>
+          <div class="disciplina-info">
+            <h4>Música e Desenvolvimento Cerebral na Infância</h4>
+            <p>Impactos da experiência musical precoce no cérebro infantil. Efeitos sobre habilidades linguísticas, motoras, cognitivas e socioemocionais.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Marcio da Costa</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">07</div>
+          <div class="disciplina-info">
+            <h4>Ritmo, Movimento e Coordenação Motora</h4>
+            <p>Relação entre estímulos rítmicos e controle motor. Sincronização, percepção temporal e utilização da música em reabilitação física.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Esp. Plínio Duarte</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">08</div>
+          <div class="disciplina-info">
+            <h4>Bases Neurais da Improvisação e Criatividade Musical</h4>
+            <p>Processos cerebrais da improvisação e criatividade. Neuroimagem funcional durante execuções espontâneas, fluidez e autoconsciência.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Adão Gonçalves</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 8: GRADE CURRICULAR (CONTINUAÇÃO) ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">06</div>
+    <h2>Grade Curricular</h2>
+    <div class="page-header-sub">Continuação — Módulo III e Aula Inaugural</div>
+  </div>
+  <div class="page-body">
+
+    <div class="modulo">
+      <div class="modulo-header">
+        <div class="modulo-numero">III</div>
+        <div class="modulo-titulo">Aplicações e Pesquisa</div>
+      </div>
+      <div class="modulo-lista">
+        <div class="disciplina-item">
+          <div class="disciplina-numero">09</div>
+          <div class="disciplina-info">
+            <h4>Música e Funções Executivas</h4>
+            <p>Como a atividade musical influencia atenção, memória de trabalho, planejamento e tomada de decisões. Evidências para crianças, adultos e idosos.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Marcio da Costa</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">10</div>
+          <div class="disciplina-info">
+            <h4>Música na Reabilitação Neurológica</h4>
+            <p>Uso da música em distúrbios como AVC, Parkinson, Alzheimer, autismo e traumas. Musicoterapia e estimulação cognitiva com fundamentos científicos.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Adão Gonçalves</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">11</div>
+          <div class="disciplina-info">
+            <h4>Metodologia da Pesquisa</h4>
+            <p>Métodos científicos aplicados à neurociência da música. Formulação de problemas, hipóteses, revisão bibliográfica, técnicas de coleta e princípios éticos.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Dr. Felipe Salles</div>
+          </div>
+        </div>
+        <div class="disciplina-item">
+          <div class="disciplina-numero">12</div>
+          <div class="disciplina-info">
+            <h4>Neuroeducação Musical e Aplicações Pedagógicas — Avaliação Final</h4>
+            <p>Estratégias pedagógicas baseadas no funcionamento cerebral, memória e atenção. Adaptação de métodos de ensino a partir da neurociência.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Ms. Adão Gonçalves</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modulo" style="margin-top: 30px;">
+      <div class="modulo-header">
+        <div class="modulo-numero" style="background: linear-gradient(135deg, var(--dourado-escuro) 0%, var(--dourado) 100%); color: var(--azul-900);"><i class="fas fa-star"></i></div>
+        <div class="modulo-titulo">Aula Inaugural — Workshop</div>
+      </div>
+      <div class="modulo-lista">
+        <div class="disciplina-item">
+          <div class="disciplina-numero" style="background: var(--dourado); color: var(--azul-900);"><i class="fas fa-rocket" style="font-size:10px;"></i></div>
+          <div class="disciplina-info">
+            <h4>Neurociência da Música: Processos Cognitivos, Emoção e Aprendizagem Musical</h4>
+            <p>Workshop de abertura com visão integrada dos principais temas do curso. Uma imersão inicial nos processos cerebrais da música, emoção e aprendizagem.</p>
+            <div class="disciplina-docente"><i class="fas fa-user"></i> Prof. Esp. Ábner Calil</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box" style="margin-top: 24px;">
+      <h4><i class="fas fa-calendar-alt"></i> Calendário Acadêmico — Aulas ao Vivo</h4>
+      <p style="font-size:12px; margin-top:8px;">As aulas ao vivo seguem o cronograma oficial do curso, com datas definidas ao longo do ano letivo. Todas as aulas são gravadas e disponibilizadas na plataforma para acesso ilimitado. O início é imediato após a matrícula.</p>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 9: CORPO DOCENTE ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">07</div>
+    <h2>Corpo Docente</h2>
+    <div class="page-header-sub">Especialistas com titulação e experiência acadêmica</div>
+  </div>
+  <div class="page-body">
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Dr. Felipe Salles</h4>
+        <span class="docente-titulo">Doutor</span>
+        <p>Especialista em metodologia científica aplicada às artes e neurociência. Amplia experiência em orientação de pesquisa e produção acadêmica.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Metodologia da Pesquisa</div>
+      </div>
+    </div>
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Ms. Marcio da Costa</h4>
+        <span class="docente-titulo">Mestre</span>
+        <p>Referência em neurociência da percepção musical, neuroplasticidade e desenvolvimento cerebral infantil. Atua em pesquisa e formação de educadores musicais.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Neurociência da Percepção Musical, Neuroplasticidade, Desenvolvimento Cerebral Infantil, Funções Executivas</div>
+      </div>
+    </div>
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Ms. Adão Gonçalves</h4>
+        <span class="docente-titulo">Mestre</span>
+        <p>Especialista em criatividade musical, improvisação e reabilitação neurológica. Pesquisador com atuação em musicoterapia e neuroeducação.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Criatividade e Improvisação, Reabilitação Neurológica, Neuroeducação Musical</div>
+      </div>
+    </div>
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Esp. Plínio Duarte</h4>
+        <span class="docente-titulo">Especialista</span>
+        <p>Expertise em cognição musical, memória e relação entre ritmo e movimento. Desenvolve abordagens práticas para aplicação em educação e reabilitação.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Cognição Musical e Memória, Ritmo e Coordenação Motora</div>
+      </div>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 10: CORPO DOCENTE (CONTINUAÇÃO) ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">07</div>
+    <h2>Corpo Docente</h2>
+    <div class="page-header-sub">Continuação</div>
+  </div>
+  <div class="page-body">
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Profa. Esp. Tati Vidal</h4>
+        <span class="docente-titulo">Especialista</span>
+        <p>Referência em música e emoção, com estudos aprofundados sobre o sistema límbico e as respostas emocionais na performance e escuta musical.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Música, Emoção e Sistema Límbico</div>
+      </div>
+    </div>
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Ms. Miguel Iago</h4>
+        <span class="docente-titulo">Mestre</span>
+        <p>Especialista em fundamentos neurocientíficos aplicados à música. Pesquisador na interface entre anatomia cerebral, fisiologia e prática musical.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Fundamentos de Neurociência para Músicos</div>
+      </div>
+    </div>
+
+    <div class="docente-card">
+      <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="docente-info">
+        <h4>Prof. Esp. Ábner Calil</h4>
+        <span class="docente-titulo">Especialista</span>
+        <p>Responsável pela aula inaugural e workshop de abertura. Apresenta uma visão integrada dos processos cognitivos, emocionais e de aprendizagem musical.</p>
+        <div class="docente-disciplinas"><i class="fas fa-book"></i> Aula Inaugural — Workshop</div>
+      </div>
+    </div>
+
+    <div class="info-box" style="margin-top: 10px;">
+      <h4><i class="fas fa-star"></i> Excelência Acadêmica</h4>
+      <p>Todos os docentes possuem titulação de especialista, mestrado ou doutorado, com experiência comprovada nas áreas de neurociência, música, educação e pesquisa científica. A pluralidade de formações garante uma abordagem interdisciplinar robusta.</p>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 11: DEPOIMENTOS ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">08</div>
+    <h2>Depoimentos e Prova Social</h2>
+    <div class="page-header-sub">A experiência de quem já se formou</div>
+  </div>
+  <div class="page-body">
+
+    <div class="depoimento-card">
+      <p class="depoimento-texto">A pós-graduação em Neurociência da Música transformou minha forma de ensinar. Hoje consigo explicar aos meus alunos o que acontece no cérebro quando eles aprendem um instrumento, e os resultados são impressionantes. A metodologia científica me deu ferramentas que nenhum outro curso ofereceu.</p>
+      <div class="depoimento-autor">
+        <div class="depoimento-avatar">AF</div>
+        <div>
+          <div class="depoimento-nome">Ana Ferreira</div>
+          <div class="depoimento-cargo">Professora de Piano e Educadora Musical</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="depoimento-card">
+      <p class="depoimento-texto">Como fonoaudióloga, a compreensão da neurociência da música ampliou drasticamente minha atuação clínica. A disciplina de Reabilitação Neurológica me proporcionou conhecimentos que aplico diariamente no tratamento de pacientes com distúrbios de fala e linguagem.</p>
+      <div class="depoimento-autor">
+        <div class="depoimento-avatar">RL</div>
+        <div>
+          <div class="depoimento-nome">Ricardo Lima</div>
+          <div class="depoimento-cargo">Fonoaudiólogo e Pesquisador</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="depoimento-card">
+      <p class="depoimento-texto">A flexibilidade do curso EAD foi fundamental para mim, que trabalho como regente e não poderia frequentar aulas presenciais. As gravações na plataforma e as aulas ao vivo com professores qualificados superaram todas as minhas expectativas.</p>
+      <div class="depoimento-autor">
+        <div class="depoimento-avatar">CS</div>
+        <div>
+          <div class="depoimento-nome">Carolina Souza</div>
+          <div class="depoimento-cargo">Regente e Musicoterapeuta</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prova-social">
+      <i class="fas fa-trophy"></i>
+      <span class="numero">10.000+</span>
+      <span class="label">Alunos certificados pelo FETES e Polo Alpha</span>
+      <a href="https://www.instagram.com/stories/highlights/18031168967084663/" class="link" target="_blank">
+        <i class="fab fa-instagram"></i> Ver feedbacks dos alunos no Instagram
+      </a>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 12: INVESTIMENTO ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-numero">09</div>
+    <h2>Investimento</h2>
+    <div class="page-header-sub">Valores e condições de pagamento</div>
+  </div>
+  <div class="page-body">
+
+    <div class="investimento-box">
+      <span class="tag">Matrículas Abertas</span>
+      <div class="investimento-preco">
+        R$ 305<span>/mês</span>
+      </div>
+      <p style="font-size:14px; color: var(--azul-200); position:relative; z-index:1; margin-top:8px;">Boleto ou Cartão — 1 + 12 parcelas</p>
+      <div class="investimento-divisor"></div>
+      <div class="investimento-avista">
+        R$ 2.500,00
+        <span>À vista com desconto especial</span>
+      </div>
+    </div>
+
+    <div class="investimento-info">
+      <div class="investimento-info-item">
+        <i class="fas fa-laptop"></i>
+        <h4>EAD</h4>
+        <p>100% online, estude de onde estiver</p>
+      </div>
+      <div class="investimento-info-item">
+        <i class="fas fa-clock"></i>
+        <h4>360 Horas</h4>
+        <p>Carga horária total da pós-graduação</p>
+      </div>
+      <div class="investimento-info-item">
+        <i class="fas fa-certificate"></i>
+        <h4>MEC</h4>
+        <p>Diploma reconhecido nacionalmente</p>
+      </div>
+      <div class="investimento-info-item">
+        <i class="fas fa-video"></i>
+        <h4>Aulas ao Vivo</h4>
+        <p>Com gravações disponíveis na plataforma</p>
+      </div>
+      <div class="investimento-info-item">
+        <i class="fas fa-file-alt"></i>
+        <h4>Artigo</h4>
+        <p>Produção científica orientada</p>
+      </div>
+      <div class="investimento-info-item">
+        <i class="fas fa-calendar-check"></i>
+        <h4>Início Imediato</h4>
+        <p>Matrícula e acesso imediatos</p>
+      </div>
+    </div>
+
+    <div class="info-box" style="margin-top:24px;">
+      <h4><i class="fas fa-info-circle"></i> Condições Especiais</h4>
+      <p>Para mais informações sobre descontos, bolsas de estudo, parcelamentos especiais ou condições para grupos e instituições, entre em contato conosco pelo WhatsApp. Nossa equipe está pronta para atender você.</p>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span class="footer-brand">FETES | Polo Alpha</span>
+    <span class="footer-dourado">Neurociência da Música</span>
+    <span>fetes.edu.br</span>
+  </div>
+</div>
+
+<!-- ==================== PÁGINA 13: CTA / MATRÍCULA ==================== -->
+<div class="page cta-page">
+  <div class="capa-deco" style="border-color: rgba(201,164,74,0.15);"></div>
+  <div class="capa-content" style="position: relative; z-index: 2; width: 100%;">
+    <div class="capa-badge" style="margin-bottom: 30px;">Pós-Graduação Lato Sensu</div>
+    <div class="cta-chamada">
+      Transforme seu conhecimento musical com base na <span class="destaque">ciência</span>. Especialize-se em <span class="destaque">Neurociência da Música</span> e amplie suas possibilidades de atuação profissional.
+    </div>
+    <a href="https://wa.me/5511972425302" class="cta-botao" target="_blank">Fazer Matrícula Agora</a>
+
+    <div class="cta-contatos">
+      <div class="cta-contato-item">
+        <i class="fab fa-whatsapp"></i>
+        <span><a href="https://wa.me/5511972425302">(11) 97242-5302</a></span>
+      </div>
+      <div class="cta-contato-item">
+        <i class="fas fa-book-open"></i>
+        <span><a href="https://wa.me/c/5511972425302">Catálogo de Cursos</a></span>
+      </div>
+      <div class="cta-contato-item">
+        <i class="fas fa-globe"></i>
+        <span><a href="http://www.fetes.edu.br">www.fetes.edu.br</a></span>
+      </div>
+      <div class="cta-contato-item">
+        <i class="fab fa-instagram"></i>
+        <span><a href="https://instagram.com/instituto__alpha">@instituto__alpha</a></span>
+      </div>
+      <div class="cta-contato-item">
+        <i class="fas fa-envelope"></i>
+        <span><a href="mailto:polo.alpha@fetes.edu.br">polo.alpha@fetes.edu.br</a></span>
+      </div>
+      <div class="cta-contato-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Polo Alpha — FETES</span>
+      </div>
+    </div>
+
+    <div class="cta-rodape">
+      <div class="cta-rodape-item"><i class="fas fa-graduation-cap"></i> Certificação MEC</div>
+      <div class="cta-rodape-item"><i class="fas fa-video"></i> Aulas ao Vivo</div>
+      <div class="cta-rodape-item"><i class="fas fa-laptop"></i> EAD 360h</div>
+      <div class="cta-rodape-item"><i class="fas fa-trophy"></i> 10.000+ Certificados</div>
+      <div class="cta-rodape-item"><i class="fas fa-calendar-check"></i> Início Imediato</div>
+    </div>
+  </div>
+  <div class="capa-deco-lines"></div>
+</div>
+
+</body>
+</html>
